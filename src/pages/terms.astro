@@ -1,0 +1,33 @@
+---
+import Base from "../layouts/Base.astro";
+import Sources from "../components/Sources.astro";
+import { formatDate } from "../lib/format";
+
+const verified = new Date("2026-12-07T00:00:00Z");
+const description =
+  "Terms for Home Service Startup Stack. The notes are not legal, insurance, or financial advice, and prices change.";
+---
+
+<Base title="Terms" description={description}>
+  <article class="prose">
+    <p class="kicker">Terms</p>
+    <h1>Terms and disclaimer</h1>
+    <p class="verified">Last verified <time datetime="2026-12-07">{formatDate(verified)}</time></p>
+    <p>
+      <strong>This site is not legal, insurance, or financial advice.</strong> It is not a law firm, an insurance agency, a lender, or a software vendor. Nothing here creates a client relationship.
+    </p>
+    <p>
+      The notes describe public pages as of the "last verified" date on each guide. Company prices, bond premiums, and underwriting rules change. A contract you sign controls your deal, not this site. Confirm a fee with the company, and a policy with the insurer, before you rely on a number.
+    </p>
+    <p>
+      "Not published" means a figure was not on the cited page on the verified date. It does not mean the charge is zero, and it does not mean a salesperson will quote that.
+    </p>
+    <p>
+      There is no warranty that a page is complete or current. To the extent the law allows, the operator of this site is not liable for decisions you make from it, including a policy, a loan, or a software subscription.
+    </p>
+    <p>
+      You may link to these pages. You may not copy a page and present it as your own product review or as a company's price list.
+    </p>
+    <Sources />
+  </article>
+</Base>

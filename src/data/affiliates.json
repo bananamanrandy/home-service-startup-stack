@@ -1,0 +1,102 @@
+{
+  "berxi": {
+    "name": "Berxi",
+    "url": "https://www.berxi.com/insurance/pressure-washing-insurance/",
+    "affiliate": false
+  },
+  "crest-capital": {
+    "name": "Crest Capital",
+    "url": "https://www.crestcapital.com/crest-capital-credit-requirements",
+    "affiliate": false
+  },
+  "echo": {
+    "name": "ECHO",
+    "url": "https://www.echo-usa.com/blowers/pb-580t",
+    "affiliate": false
+  },
+  "ergo-next": {
+    "name": "ERGO NEXT Insurance",
+    "url": "https://www.nextinsurance.com/business/pressure-washing-insurance/",
+    "affiliate": false
+  },
+  "gorilladesk": {
+    "name": "GorillaDesk",
+    "url": "https://gorilladesk.com/pricing/",
+    "affiliate": false
+  },
+  "housecall-pro": {
+    "name": "Housecall Pro",
+    "url": "https://www.housecallpro.com/pricing/",
+    "affiliate": false
+  },
+  "insurance-canopy": {
+    "name": "Insurance Canopy",
+    "url": "https://www.insurancecanopy.com/cleaning-business-insurance/pressure-washing",
+    "affiliate": false
+  },
+  "insureon": {
+    "name": "Insureon",
+    "url": "https://www.insureon.com/auto-services-business-insurance/garage-keepers-insurance",
+    "affiliate": false
+  },
+  "jet-surety": {
+    "name": "Jet Insurance Company",
+    "url": "https://jetsurety.com/janitorial-services-bond",
+    "affiliate": false
+  },
+  "jobber": {
+    "name": "Jobber",
+    "url": "https://www.getjobber.com/pricing/",
+    "affiliate": false
+  },
+  "lawnpro": {
+    "name": "LawnPro",
+    "url": "https://www.lawnprosoftware.com/pricing",
+    "affiliate": false
+  },
+  "national-funding": {
+    "name": "National Funding",
+    "url": "https://www.nationalfunding.com/products/equipment-financing/",
+    "affiliate": false
+  },
+  "sba": {
+    "name": "U.S. Small Business Administration",
+    "url": "https://www.sba.gov/funding-programs/loans/7a-loans",
+    "affiliate": false
+  },
+  "service-autopilot": {
+    "name": "Service Autopilot",
+    "url": "https://www.serviceautopilot.com/pricing/",
+    "affiliate": false
+  },
+  "servicetitan": {
+    "name": "ServiceTitan",
+    "url": "https://www.servicetitan.com/pricing",
+    "affiliate": false
+  },
+  "standard-capital": {
+    "name": "Standard Capital",
+    "url": "https://www.standardcc.com/financingoptions",
+    "affiliate": false
+  },
+  "suretybonds": {
+    "name": "SuretyBonds.com",
+    "url": "https://www.suretybonds.com/commercial/janitorial-service-bonds",
+    "affiliate": false
+  },
+  "toro": {
+    "name": "Toro",
+    "url": "https://www.toro.com/en/product/21219",
+    "affiliate": false
+  },
+  "workiz": {
+    "name": "Workiz",
+    "url": "https://www.workiz.com/pricing-plans/",
+    "affiliate": false
+  },
+  "yardbook": {
+    "name": "Yardbook",
+    "url": "https://www.yardbook.com/pages/pricing",
+    "affiliate": false
+  }
+}
